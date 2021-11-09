@@ -1,1 +1,1 @@
-![ForkBoard](/images/fork-board-gray.png)
+[ForkBoard](/images/fork-board-gray.png)
