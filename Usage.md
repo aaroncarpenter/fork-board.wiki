@@ -1,10 +1,10 @@
-[Supported Coins](https://github.com/aaroncarpenter/fork-board/wiki/usage#supported)
+[Supported Coins](https://github.com/aaroncarpenter/fork-board/wiki/usage#supported-coins)
 
-[Getting Started](https://github.com/aaroncarpenter/fork-board/wiki/usage#getting)
+[Getting Started](https://github.com/aaroncarpenter/fork-board/wiki/usage#getting-started)
 
-[NFT Recovery](https://github.com/aaroncarpenter/fork-board/wiki/usage#nft)
+[NFT Recovery](https://github.com/aaroncarpenter/fork-board/wiki/usage#nft-recovery)
 
-[Dashboard Features](https://github.com/aaroncarpenter/fork-board/wiki/usage#dashboard)
+[Dashboard Features](https://github.com/aaroncarpenter/fork-board/wiki/usage#dashboard-features)
 
 # Supported Coins
 Due to our tight integration with AllTheBlocks.NET (ATB), ForkBoard retrieves all of it's coin configuration data directly from the ATB API.  The advantage of this approach, opposed to a static configuration, is that new coins/forks are automatically supported when they are added to the ATB site.  Just a quick restart of ForkBoard is all it takes to get support for the latest forks, unlike other wallet monitoring apps.  Serendipity!
