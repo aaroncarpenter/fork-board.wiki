@@ -1,3 +1,4 @@
+__TOC__
 [Supported Coins](https://github.com/aaroncarpenter/fork-board/wiki/usage#supported-coins)
 
 [Getting Started](https://github.com/aaroncarpenter/fork-board/wiki/usage#getting-started)
