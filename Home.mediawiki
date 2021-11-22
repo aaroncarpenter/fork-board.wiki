@@ -1,7 +1,7 @@
 __TOC__
 
 ==Welcome to Forkboard!==
-Do you farm Chia and multiple forks and are looking for an easier way to keep track of all of your wallet balances.  Do you have a hard time keeping track of when you can claim your 7/8 fork rewards?  If so, you need ForkBoard!
+Do you farm Chia and multiple forks and are looking for an easier way to keep track of all of your wallet balances.  Curious just how much all of those coins are actually worth?  Do you have a hard time keeping track of when you can claim your 7/8 fork rewards?  If so, you need ForkBoard!
 
 ==What is it?==
 It's is a simple, lightweight dashboard application that enables you to monitor the wallet balances of Chia and any other forks currently supported by AllTheBlocks.NET (ATB).  The app is written in ElectronJS with UI built on jQuery and Bootstrap so it's compatible with Windows, Linux and MacOS.  It also has a very low memory footprint (MUCH less it takes to use Chrome to check your wallet balance on the ATB site) so it's "friendly" to memory constrained systems.
