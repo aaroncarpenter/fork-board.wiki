@@ -10,11 +10,11 @@ We utilize a simple Bootstrap card layout to aggregate wallet balances at the co
 
 =How do I get it?=
 ==Windows Users== 
-Download the latest EXE release version from Github.  All required software packages are included in the EXE so just install and GO.  
+Download the latest EXE release from the [https://github.com/aaroncarpenter/fork-board/releases ForkBoard] repo.  All required software packages are included in the EXE so just install and GO.  
 ==MacOS Users== 
-Download the latest DMG release version from Github.  All required software packages are included in the DMG so just install and GO.  
+Download the latest DMG release from the [https://github.com/aaroncarpenter/fork-board/releases ForkBoard] repo.  All required software packages are included in the DMG so just install and GO.  
 ==Ubuntu Users==
-Download the latest DEB release version from Github.  All required software packages are included in the DMG so just install and GO.  When first opening the app, if the loading spinner stays on the screen, you may need to grant you user permissions to the /usr/lib/forkboard directory.
+Download the latest DEB release from the [https://github.com/aaroncarpenter/fork-board/releases ForkBoard] repo.  All required software packages are included in the DMG so just install and GO.  When first opening the app, if the loading spinner stays on the screen, you may need to grant you user permissions to the /usr/lib/forkboard directory.
 <pre>sudo chmod -R a+rwx /usr/lib/forkboard/</pre>  
 ==Arch Linux Users==
 Sparklyballs created a PKGBUILD script to build the tool from the source.  Find it here (https://github.com/sparklyballs/fork-board/blob/master/PKGBUILD).
