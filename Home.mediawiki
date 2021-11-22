@@ -21,7 +21,7 @@ Sparklyballs created a PKGBUILD script to build the tool from the source.  Find 
 ===Everyone else===
 For other flavors of Linux, use NPM and electron-packager to build it from the source code.
 
-After installation, visit the [Usage](https://github.com/aaroncarpenter/fork-board/wiki/Usage) page to get started.
+After installation, visit the [[Usage]] page to get started.
 
 ==Shout Outs!==
 
