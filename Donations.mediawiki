@@ -2,7 +2,7 @@ __NOTOC__
 =Donations Appreciated!=
 
 ==Paypal==
-[https://www.paypalobjects.com/en_US/i/btn/btn_donate_SM.gif)](https://www.paypal.com/cgi-bin/webscr?business=RQTNMZU86936G&no_recurring=0&currency_code=USD Paypal]
+[https://www.paypal.com/cgi-bin/webscr?business=RQTNMZU86936G&no_recurring=0&currency_code=USD Paypal]
 ==Chia==
 xch1vs77adnwhac9ctjzt90tk78fs02yazcnmeu8j648g0v4qdhdq6zsqn73kj
 ==HDD==
