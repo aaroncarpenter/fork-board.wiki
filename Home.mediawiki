@@ -9,7 +9,7 @@ It's is a simple, lightweight dashboard application that enables you to monitor 
 We utilize a simple Bootstrap card layout aggregating wallet balances at the coin level to display Total Coins, balance change in the last 24 hrs and USD (where available from [http://XCHForks.com XCHForks.com]).  If that wasn't enough, with one click, the cards switch from showing the wallet balance to showing the number of coins that are currently available to be recovered for each coin you have entered.  One more click opens a window to the ATB NFT Recovery page where you are able to start the recovery process.  Easy peasy!
 
 =How do I get it?=
-After installation, visit the [[Usage]] page to get started.
+After installation, visit the [[Usage]] page to get started and join us on [https://discord.gg/pW9nNDt8 Discord].
 
 ==Windows Users== 
 Download the latest EXE release from the [https://github.com/aaroncarpenter/fork-board/releases ForkBoard] repo.  All required software packages are included in the EXE so just install and GO.  
