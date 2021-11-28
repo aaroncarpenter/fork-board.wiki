@@ -36,7 +36,7 @@ For those users with multiple launcherIds, they can be entered into the Set Laun
 ==Display Themes==
 ForkBoard has dark-theme support.  Just click the icon in the upper right of the dashboard to switch between light and dark modes.  The selected theme is stored so the app will automatically go back to the previously selected theme if you restart the app.
 ==Card Sorting==
-The following sort orders are supported in ForkBoard
+The following sort orders are supported in ForkBoard.  You can change the sort by moving your mouse to the "Sort" text in the upper right and selecting a different option.
 * None - This is the default sort order based on the order that the wallets were added into the app.
 * USD
 * Name
