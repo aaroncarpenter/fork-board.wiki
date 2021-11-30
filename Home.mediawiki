@@ -16,7 +16,7 @@ Download the latest EXE release from the [https://github.com/aaroncarpenter/fork
 ==MacOS Users== 
 Download the latest DMG release from the [https://github.com/aaroncarpenter/fork-board/releases ForkBoard] repo.  All required software packages are included in the DMG so just install and GO.  
 ==Ubuntu Users==
-Download the latest DEB release from the [https://github.com/aaroncarpenter/fork-board/releases ForkBoard] repo.  All required software packages are included in the DMG so just install and GO.  When first opening the app, if the loading spinner stays on the screen, you may need to grant you user permissions to the /usr/lib/forkboard directory.
+Download the latest DEB release from the [https://github.com/aaroncarpenter/fork-board/releases ForkBoard] repo.  All required software packages are included in the DEB so just install and GO.  When first opening the app, if the loading spinner stays on the screen, you may need to grant your user permissions to the /usr/lib/forkboard directory.
 <pre>sudo chmod -R a+rwx /usr/lib/forkboard/</pre>  
 ==Arch Linux Users==
 Sparklyballs created a PKGBUILD script to build the tool from the source.  Find it here (https://github.com/sparklyballs/fork-board/blob/master/PKGBUILD).
@@ -25,10 +25,12 @@ For other flavors of Linux, use NPM and electron-packager to build it from the s
 
 =Shout Outs!=
 
-Shout out to SpaceFarmers.IO for their support.  If any of you are looking for a Chia Farming Pool to join, look no further.  Special thanks to PhillWalker, Vleesbanaan and AJ for their feedback, suggestions and thorough testing of the pre-release versions.
-
 <pre>I must say, the ForkBoard so far is one of my top 5 screens I check now in terms of frequency per day.  
 I am addicted! :)   -Vleesbanaan </pre>
+
+<pre>Great work on this! Definitely something I didn't know I needed, but now won't be able to live without -sub_ohm </pre>
+
+Shout out to SpaceFarmers.IO for their support.  If any of you are looking for a Chia Farming Pool to join, look no further.  Special thanks to PhillWalker, Vleesbanaan and AJ for their feedback, suggestions and thorough testing of the pre-release versions.
 
 =Screenshots=
 
