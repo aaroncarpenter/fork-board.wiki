@@ -1,7 +1,7 @@
 __TOC__
 
 =Welcome to Forkboard!=
-Do you farm Chia and multiple forks and are looking for an easier way to keep track of all of your wallet balances.  Curious just how much all of those coins are actually worth?  Do you have a hard time keeping track of when you can claim your 7/8 fork rewards?  If so, you need ForkBoard!
+Do you farm Chia and multiple forks and are looking for an easier way to keep track of all of your wallet balances?  Curious just how much all of those coins are actually worth?  Have a hard time keeping track of when you can claim your 7/8 fork rewards?  If so, you need ForkBoard!
 
 =What is it?=
 It's is a simple, lightweight dashboard application that enables you to monitor the wallet balances of Chia and any other forks currently supported by [https://AllTheBlocks.NET AllTheBlocks.NET] (ATB).  The app is written in ElectronJS with UI built on jQuery/Bootstrap and it's compatible with Windows, Linux and MacOS.  It also has a very low memory footprint (MUCH less it takes to use Chrome to check your wallet balance on the ATB site) so it's "friendly" to memory constrained systems.
@@ -29,6 +29,12 @@ For other flavors of Linux, use NPM and electron-packager to build it from the s
 I am addicted! :)   -Vleesbanaan </pre>
 
 <pre>Great work on this! Definitely something I didn't know I needed, but now won't be able to live without -sub_ohm </pre>
+
+<pre>A must for fork users! Really great peace of work you delivered! I'm sure this will become one of the 
+default tools most farmers will use! -AJ </pre>
+
+<pre>Cracking tool, been using it for the past couple of months. Would have been lost without it!   
+Especially for those forks without GUI's! -Phill </pre>
 
 Shout out to SpaceFarmers.IO for their support.  If any of you are looking for a Chia Farming Pool to join, look no further.  Special thanks to PhillWalker, Vleesbanaan and AJ for their feedback, suggestions and thorough testing of the pre-release versions.
 
