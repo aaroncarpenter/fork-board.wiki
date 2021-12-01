@@ -8,9 +8,23 @@ Due to our tight integration with [https://AllTheBlocks.NET AllTheBlocks.NET] (A
 The first step is to add your wallets into ForkBoard.  Click Add Wallet on the File menu to show the textbox where you can add your wallet addresses.  Addresses may be entered one at a time or all at once separated by a comma.  When complete, click the "Check" to the right to add the wallet address into the dashboard.  Click the "X" to cancel wallet entry and hide the text box.  If you try to enter the same wallet address or one that isn't currently supported a message will be displayed.  I won't lie, this initial step is tedious if you farm a lot of forks.  But, the bulk of the work only needs to be done once.
 
 ===Finding your wallet addresses===
-There are several ways to get your wallet addresses.  The best way I have found is to go to the Wallets page on the Chia/Fork GUI.  Look for incoming transactions and copy the unique values from the TO a column.  
+There are several ways to get your wallet addresses.  The best way I have found is to go to the Wallets page on the Chia/Fork GUI.  Look for incoming transactions and copy the unique values from the TO column.  
 
 Note: Forks that give full rewards (chives, tad, cryptodoge, etc) are usually going to have one wallet address.  Other forks where you have to claim your 7/8 rewards are typically going to have 2 or more wallet addresses, one where 1/8 rewards for immediately and another for the 7/8 recovered coins.
+
+===Finding your wallet addresses - COMPLICATED WAY===
+If you have been through the transaction list and the balance in ForkBoard is still not matching the balance shown in the GUI, you are going to need to retrieve the wallet address information from your wallet DB
+
+#Download a SQLite viewer app.  I recommend [https://sqlitebrowser.org/dl SQLite Browser]
+#In the viewer app, odpen the Chia Wallet DB.  The filename starts with blockchain_wallet_v1_mainnet and is located in /.chia/mainnet/wallet/db/.
+#Run the following query.  This will return a table of the puzzle hashes that correspond to your wallet addresses.  When I ran this query it returned 14 records.
+##<pre>SELECT puzzle_hash, wallet_type, wallet_id, used FROM derivation_paths WHERE used = 1</pre>
+#Open [https://alltheblocks.net/tools/puzzlehash-address-converter Puzzlehash Address Converter] on the AllTheBlocks.NET site.  
+##In the PuzzleHash->Address section, enter "xch" into the Prefix field and copy/paste the puzzle hash from the first row of the results from the query above.  
+##Press "convert".  The value in the Result field is your wallet address. Copy/paste that value directly into ForkBoard's "Add Wallet" area or a text file then paste into ForkBoard afterward converting all of the hashes.
+##Repeat the Convert process for each puzzle hash value returned in the query.
+
+As I mentioned, when I run the query in my wallet db, it returned 14 hashes/addresses, but only 4 of those addresses actually have a balance.  If you add all of your converted wallets into ForkBoard, you can then remove those with 0 balances.  If desired, just click on the card to bring up the Wallet Details box, scroll through the list of wallets and delete the wallets with 0 balances using the " X " in the upper right of the Wallet card.  FYI - There is a slight performance penalty during refresh for keeping the 0 balance wallets in ForkBoard because it's still having to retrieve the balances.
 
 ==Viewing Wallet Details==
 Clicking on any of the coin cards will display a modal dialog listing the wallet addresses for the selected coin.  The wallet address and balance information is displayed in a "card" format similar to the main dashboard.
