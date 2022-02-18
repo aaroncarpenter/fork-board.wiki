@@ -12,8 +12,12 @@ There are several ways to get your wallet addresses.  The best way I have found 
 
 Note: Forks that give full rewards (chives, tad, cryptodoge, etc) are usually going to have one wallet address.  Other forks where you have to claim your 7/8 rewards are typically going to have 2 or more wallet addresses, one where 1/8 rewards for immediately and another for the 7/8 recovered coins.
 
+===Using the ForkBoard Wallet Tool===
+Running this tool from the machine running your full nodes will enable you to easily extract the "used" wallet addresses from your chia/fork wallet dbs and then export them into a file that can be imported directly into ForkBoard.
+[https://github.com/aaroncarpenter/fork-board-wallet-tool/releases/latest]
+
 ===Finding your wallet addresses - COMPLICATED WAY===
-If you have been through the transaction list and the balance in ForkBoard is still not matching the balance shown in the GUI, you are going to need to retrieve the wallet address information from your wallet DB
+If you have been through the transaction list and the balance in ForkBoard is still not matching the balance shown in the GUI and you aren't comfortable using the Wallet Tool above, you are going to need to retrieve the wallet address information from your wallet DB
 
 #Download a SQLite viewer app.  I recommend [https://sqlitebrowser.org/dl SQLite Browser]
 #In the viewer app, odpen the Chia Wallet DB.  The filename starts with blockchain_wallet_v1_mainnet and is located in /.chia/mainnet/wallet/db/.
