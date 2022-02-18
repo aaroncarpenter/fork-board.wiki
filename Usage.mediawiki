@@ -7,14 +7,14 @@ Due to our tight integration with [https://AllTheBlocks.NET AllTheBlocks.NET] (A
 ==Add a Wallet==
 The first step is to add your wallets into ForkBoard.  Click Add Wallet on the File menu to show the textbox where you can add your wallet addresses.  Addresses may be entered one at a time or all at once separated by a comma.  When complete, click the "Check" to the right to add the wallet address into the dashboard.  Click the "X" to cancel wallet entry and hide the text box.  If you try to enter the same wallet address or one that isn't currently supported a message will be displayed.  I won't lie, this initial step is tedious if you farm a lot of forks.  But, the bulk of the work only needs to be done once.
 
-===Finding your wallet addresses===
-There are several ways to get your wallet addresses.  The best way I have found is to go to the Wallets page on the Chia/Fork GUI.  Look for incoming transactions and copy the unique values from the TO column.  
-
-Note: Forks that give full rewards (chives, tad, cryptodoge, etc) are usually going to have one wallet address.  Other forks where you have to claim your 7/8 rewards are typically going to have 2 or more wallet addresses, one where 1/8 rewards for immediately and another for the 7/8 recovered coins.
-
 ===Using the ForkBoard Wallet Tool===
 Running this tool from the machine running your full nodes will enable you to easily extract the "used" wallet addresses from your chia/fork wallet dbs and then export them into a file that can be imported directly into ForkBoard.
 [https://github.com/aaroncarpenter/fork-board-wallet-tool/releases/latest]
+
+===Finding your wallet addresses - MANUALLY===
+There are several ways to get your wallet addresses.  The best way I have found is to go to the Wallets page on the Chia/Fork GUI.  Look for incoming transactions and copy the unique values from the TO column.  
+
+Note: Forks that give full rewards (chives, tad, cryptodoge, etc) are usually going to have one wallet address.  Other forks where you have to claim your 7/8 rewards are typically going to have 2 or more wallet addresses, one where 1/8 rewards go directly and another for the 7/8 recovered coins.
 
 ===Finding your wallet addresses - COMPLICATED WAY===
 If you have been through the transaction list and the balance in ForkBoard is still not matching the balance shown in the GUI and you aren't comfortable using the Wallet Tool above, you are going to need to retrieve the wallet address information from your wallet DB
