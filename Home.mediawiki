@@ -14,23 +14,23 @@ Due to our tight integration with [https://AllTheBlocks.NET AllTheBlocks.NET] (A
 =How do I get it?=
 After installation, visit the [[Usage]] page to get started and join us on [https://discord.gg/pW9nNDt8 Discord].
 
-==Windows Users== 
+==Windows Users== __NOTOC__
 Download the latest EXE release from the [https://github.com/aaroncarpenter/fork-board/releases ForkBoard] repo.  All required software packages are included in the EXE so just install and GO.  
-==MacOS Users== 
+==MacOS Users== __NOTOC__
 Download the latest DMG release from the [https://github.com/aaroncarpenter/fork-board/releases ForkBoard] repo.  All required software packages are included in the DMG so just install and GO.  
-==Ubuntu Users==
+==Ubuntu Users==__NOTOC__
 Download the latest DEB release from the [https://github.com/aaroncarpenter/fork-board/releases ForkBoard] repo.  All required software packages are included in the DEB so just install and GO.  When first opening the app, if the loading spinner stays on the screen, you may need to grant your user permissions to the /usr/lib/forkboard directory.
 <pre>sudo chmod -R a+rwx /usr/lib/forkboard/</pre>  
-==Arch Linux Users==
+==Arch Linux Users==__NOTOC__
 Sparklyballs created a PKGBUILD script to build the tool from the source.  Find it here (https://github.com/sparklyballs/fork-board/blob/master/PKGBUILD).
-==Everyone else==
+==Everyone else==__NOTOC__
 For other flavors of Linux, use NPM and electron-packager to build it from the source code.
 
 =Getting Started=
 ==Add a Wallet==
 The first step is to add your wallets into ForkBoard.  
 
-===Using the ForkBoard Wallet Tool===
+===Using the ForkBoard Wallet Tool===__NOTOC__
 Running this tool from the machine running your full nodes will enable you to easily extract the "used" wallet addresses from your chia/fork wallet dbs. 
 Then, you can either export them into a file that can be imported directly into ForkBoard or copy the addresses into the clipboard and paste them into the text box on the "Add Wallet" panel.
 
@@ -40,14 +40,14 @@ If you export a file, first you will need to copy that file to the machine runni
 
 In my experience, some of the wallet addresses flagged as "used" in the db don't have an actual balance.  After importing, you can click on a particular fork's card to see all of the wallets.  There isn't much harm in leaving those empty wallets there aside from the unnecessary API calls to get the balances.
 
-===Finding your wallet addresses - MANUALLY=== 
+===Finding your wallet addresses - MANUALLY=== __NOTOC__
 Click Add Wallet on the File menu to show the textbox where you can add your wallet addresses.  Addresses may be entered one at a time or all at once separated by a comma.  When complete, click the "Check" to the right to add the wallet address into the dashboard.  Click the "X" to cancel wallet entry and hide the text box.  If you try to enter the same wallet address or one that isn't currently supported a message will be displayed.  I won't lie, this initial step is tedious if you farm a lot of forks.  But, the bulk of the work only needs to be done once.
 
 There are several ways to get your wallet addresses.  The best way I have found is to go to the Wallets page on the Chia/Fork GUI.  Look for incoming transactions and copy the unique values from the TO column.  
 
 Note: Forks that give full rewards (chives, tad, cryptodoge, etc) are usually going to have one wallet address.  Other forks where you have to claim your 7/8 rewards are typically going to have 2 or more wallet addresses, one where 1/8 rewards go directly and another for the 7/8 recovered coins.
 
-===Finding your wallet addresses - COMPLICATED WAY===
+===Finding your wallet addresses - COMPLICATED WAY=== __NOTOC__
 If you have been through the transaction list and the balance in ForkBoard is still not matching the balance shown in the GUI and you aren't comfortable using the Wallet Tool above, you are going to need to retrieve the wallet address information from your wallet DB
 
 #Download a SQLite viewer app.  I recommend [https://sqlitebrowser.org/dl SQLite Browser]
@@ -78,7 +78,7 @@ One of the cool features of ForkBoard is that it can display the number of recov
 
 Due to limitations of the ATB API, it is currently not possible to recovery coins through the API.  Therefore, an "Open NFT Recovery Site" button appears when viewing the recoverable balances.  Clicking it will open the ATB NFT Recovery site.  Windows and Linux users will see the ATB site in a modal dialog.  For MacOS users, due to issues with handling of modal windows, the ATB site will open in your default browser window. Your launcherId will automatically be populated into the LauncherId field on the ATB site when it loads.  Then, just follow the instructions on their site.  After completing the ATB's recovery process, you can come back to the dashboard and wait for the recovered coins to arrive, which can take a few minutes.
 
-==Multiple LauncherIds==
+==Multiple LauncherIds==__NOTOC__
 For those users with multiple launcherIds, they can be entered into the Set Launcher Ids text box using a comma separated format.  If multiple are entered, you can switch between them by mousing over the LauncherId shown at the top of the Recovery Dashboard.  When the mouse hovers on the button, a dropdown will appear that shows the list of LauncherIds.  Selecting an item from the list will retrieve the recoverable balances for that launcherId from ATB.  When you are ready to recover, clicking the Open NFT Recovery Site button will prepopulate the LauncherId on the ATB site with the LauncherId you are currently viewing in the dashboard.
 
 =Dashboard Features=
