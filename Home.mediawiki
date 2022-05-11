@@ -34,7 +34,7 @@ The first step is to add your wallets into ForkBoard.
 Running this tool from the machine running your full nodes will enable you to easily extract the "used" wallet addresses from your chia/fork wallet dbs. 
 Then, you can either export them into a file that can be imported directly into ForkBoard or copy the addresses into the clipboard and paste them into the text box on the "Add Wallet" panel.
 
-[[https://github.com/aaroncarpenter/fork-board-wallet-tool/releases/latest Download the ForkBoard Wallet Tool]]
+[https://github.com/aaroncarpenter/fork-board-wallet-tool/releases/latest Download the ForkBoard Wallet Tool]
 
 If you export a file, first you will need to copy that file to the machine running ForkBoard.  Then, you can select the "Import ForkBoard Wallet Tool Export" option on the file menu.
 
