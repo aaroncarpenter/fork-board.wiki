@@ -12,7 +12,7 @@ We utilize a simple Bootstrap card layout aggregating wallet balances at the coi
 Due to our tight integration with [https://AllTheBlocks.NET AllTheBlocks.NET] (ATB), ForkBoard retrieves all of it's coin configuration data directly from the ATB API.  The advantage of this approach, opposed to a static app configuration, is that new coins/forks are automatically supported when they are added to the ATB site.  Just a quick restart of ForkBoard is all it takes to get support for the latest forks, unlike other wallet monitoring apps.  '''''Serendipity!'''''  You can see an updated list of supported coins by visiting the ATB site.
 
 =How do I get it?=
-After installation, visit the [[Usage]] page to get started and join us on [https://discord.gg/c6MXDR9TQD Discord].
+After installation, join us on [https://discord.gg/c6MXDR9TQD Discord].
 
 ==Windows Users== __NOTOC__
 Download the latest EXE release from the [https://github.com/aaroncarpenter/fork-board/releases ForkBoard] repo.  All required software packages are included in the EXE so just install and GO.  
