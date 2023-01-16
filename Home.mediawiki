@@ -116,12 +116,9 @@ There is a small switch at the bottom-right of the screen that enables the dashb
 
 ==Graphs (New in v1.1)==
 In v1.1, the ability to display graphs was added.  Check out the various types of graphs below.  All balance values on the graph will be displayed in the currency selected on the dashboard.  Coin counts and wallet balance information are only available from the date that a user first installed v1.1 so the graphs may not show any information until a day or so after installing v1.1.
-===Overall Balance===
-Click the Actual Balance value at the top of the dashboard to see your balance going back 30/60/90 days.
-===Coin Balance===
-Click anywhere in the middle of any of the Coin cards on the dashboard to see your coin count & balance going back 30/60/90 days.
-===Coin Price History===
-Click the Coin Price on the lower right of any of the Coin cards on the dashboard to see the coin price going back 30/60/90 days.
+* Overall Balance: Click the Actual Balance value at the top of the dashboard to see your balance going back 30/60/90 days.
+* Coin Balance: Click anywhere in the middle of any of the Coin cards on the dashboard to see your coin count & balance going back 30/60/90 days.
+* Coin Price History: Click the Coin Price on the lower right of any of the Coin cards on the dashboard to see the coin price going back 30/60/90 days.
 
 =Shout Outs!=
 
